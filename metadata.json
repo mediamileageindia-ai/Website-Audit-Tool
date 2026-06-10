@@ -1,0 +1,6 @@
+{
+  "name": "Media Mileage Free SEO Audit Tool",
+  "description": "Analyze website SEO, PageSpeed performance, backlinks, mobile responsiveness, local presence, security, and AI search (AEO) readiness. Get instant reports and AI-powered optimization advice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
